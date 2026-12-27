@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-label="GitHub Stats for georgian3590">
+  <defs>
+    <clipPath id="lang-bar-clip">
+      <rect x="22" y="56" width="424" height="14" rx="7"/>
+    </clipPath>
+  </defs>
+
+  <!-- Left card: GitHub Snapshot -->
+  <g transform="translate(0, 0)">
+    <rect x="0.75" y="0.75" width="403.5" height="188.5" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+    <circle cx="26" cy="30" r="4" fill="#f46623"/>
+    <text x="38" y="34.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#f0f6fc">GitHub Snapshot</text>
+    <text x="382" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#8b949e">@georgian3590</text>
+    <rect x="22" y="54" width="174" height="48" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/><text x="36" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8b949e">Public Repos</text><text x="36" y="93" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17" font-weight="700" fill="#f0f6fc">12</text><rect x="208" y="54" width="174" height="48" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/><text x="222" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8b949e">Original Projects</text><text x="222" y="93" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17" font-weight="700" fill="#f0f6fc">7</text><rect x="22" y="114" width="174" height="48" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/><text x="36" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8b949e">Public Gists</text><text x="36" y="153" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17" font-weight="700" fill="#f0f6fc">5</text><rect x="208" y="114" width="174" height="48" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/><text x="222" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8b949e">Years on GitHub</text><text x="222" y="153" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17" font-weight="700" fill="#f0f6fc">9+</text>
+  </g>
+
+  <!-- Right card: Language Breakdown -->
+  <g transform="translate(432, 0)">
+    <rect x="0.75" y="0.75" width="467.5" height="188.5" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+    <circle cx="26" cy="30" r="4" fill="#58a6ff"/>
+    <text x="38" y="34.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#f0f6fc">Language Breakdown</text>
+    <text x="446" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#8b949e">public original repos</text>
+
+    <rect x="22" y="56" width="424" height="14" rx="7" fill="#21262d"/>
+    <g clip-path="url(#lang-bar-clip)">
+      <rect x="22.00" y="56" width="265.87" height="14" fill="#dea584"/><rect x="287.87" y="56" width="97.43" height="14" fill="#da5b0b"/><rect x="385.30" y="56" width="42.10" height="14" fill="#e34c26"/><rect x="427.40" y="56" width="11.73" height="14" fill="#f1e05a"/><rect x="439.13" y="56" width="6.87" height="14" fill="#563d7c"/>
+    </g>
+
+    <circle cx="27" cy="88" r="5" fill="#dea584"/><text x="40" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#c9d1d9">Rust</text><text x="222" y="92" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#8b949e">62.7%</text><circle cx="241" cy="88" r="5" fill="#da5b0b"/><text x="254" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#c9d1d9">Jupyter Notebook</text><text x="436" y="92" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#8b949e">23.0%</text><circle cx="27" cy="112" r="5" fill="#e34c26"/><text x="40" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#c9d1d9">HTML</text><text x="222" y="116" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#8b949e">9.9%</text><circle cx="241" cy="112" r="5" fill="#f1e05a"/><text x="254" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#c9d1d9">JavaScript</text><text x="436" y="116" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#8b949e">2.8%</text><circle cx="27" cy="136" r="5" fill="#563d7c"/><text x="40" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#c9d1d9">CSS</text><text x="222" y="140" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#8b949e">1.6%</text>
+    <text x="446" y="176" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#8b949e">Updated 2026-12-27</text>
+  </g>
+</svg>

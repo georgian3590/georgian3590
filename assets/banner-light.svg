@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-label="Gauraw Kumar Singh — Staff Software Engineer @ Google">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f6f8fa"/>
+    </linearGradient>
+    <linearGradient id="accent-bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d94e0f"/>
+      <stop offset="50%" stop-color="#0969da"/>
+      <stop offset="100%" stop-color="#1a7f37"/>
+    </linearGradient>
+    <radialGradient id="glow-rust" cx="85%" cy="22%" r="42%">
+      <stop offset="0%" stop-color="#d94e0f" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#d94e0f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-blue" cx="18%" cy="88%" r="45%">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0969da" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#d0d7de" stroke-width="0.6" stroke-opacity="0.55"/>
+    </pattern>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="898" height="238" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <rect width="900" height="240" fill="url(#bg)"/>
+    <rect width="900" height="240" fill="url(#grid)"/>
+    <rect width="900" height="240" fill="url(#glow-rust)"/>
+    <rect width="900" height="240" fill="url(#glow-blue)"/>
+
+    <!-- Top accent bar -->
+    <rect x="0" y="0" width="900" height="4" fill="url(#accent-bar)"/>
+
+    <!-- Subtle geometric right-side motif -->
+    <g transform="translate(690, 32)" fill="none" stroke-width="1.2">
+      <rect x="44" y="18" width="128" height="128" rx="18" stroke="#d0d7de" stroke-opacity="0.95"/>
+      <rect x="66" y="40" width="128" height="128" rx="18" stroke="#d94e0f" stroke-opacity="0.4"/>
+      <circle cx="108" cy="82" r="26" stroke="#0969da" stroke-opacity="0.45"/>
+      <circle cx="108" cy="82" r="6" fill="#d94e0f" stroke="none"/>
+      <line x1="20" y1="82" x2="82" y2="82" stroke="#1a7f37" stroke-opacity="0.4" stroke-dasharray="4 4"/>
+      <line x1="108" y1="108" x2="108" y2="176" stroke="#0969da" stroke-opacity="0.3" stroke-dasharray="4 4"/>
+    </g>
+
+    <!-- Terminal prompt pill -->
+    <rect x="48" y="44" width="174" height="30" rx="15" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+    <circle cx="66" cy="59" r="4.5" fill="#d94e0f"/>
+    <text x="80" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#24292f">~/georgian3590</text>
+
+    <!-- Name & subtitle -->
+    <text x="48" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.8" fill="#1f2328">Gauraw Kumar Singh</text>
+    <text x="48" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#59636e">Staff Software Engineer @ Google  ·  Systems, Rust &amp; AI Tooling</text>
+
+    <!-- Focus tags -->
+    <g transform="translate(48, 186)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+      <rect x="0" y="0" width="62" height="24" rx="6" fill="#fff1eb" stroke="#d94e0f" stroke-opacity="0.35"/>
+      <text x="31" y="16" text-anchor="middle" fill="#a63206">rust</text>
+
+      <rect x="72" y="0" width="136" height="24" rx="6" fill="#ddf4ff" stroke="#0969da" stroke-opacity="0.35"/>
+      <text x="140" y="16" text-anchor="middle" fill="#0550ae">zero-dependency</text>
+
+      <rect x="218" y="0" width="102" height="24" rx="6" fill="#dafbe1" stroke="#1a7f37" stroke-opacity="0.35"/>
+      <text x="269" y="16" text-anchor="middle" fill="#116329">ai-tooling</text>
+    </g>
+  </g>
+
+  <rect x="0.75" y="0.75" width="898.5" height="238.5" rx="16" fill="none" stroke="#d0d7de" stroke-width="1.5"/>
+</svg>
